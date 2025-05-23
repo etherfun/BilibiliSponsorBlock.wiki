@@ -9,9 +9,9 @@
     - 这样有助于避免在告别语之后突然切换到片尾片段，造成画面或声音上的突兀。只需包含告别语，并随之移除（不必要的）切换。
     - 参见Daily Dose Of Internet Intros就在视频的末尾。
         > 译者注: YouTube上的一个频道
-- 仅凭捐赠者列表并不符合" 鸣谢 "的资格，属于[无偿/自我推广](./Unpaid_Self_Promotion.md)，请参阅下方的特殊情况。
+- 仅凭捐赠者列表并不符合" 鸣谢 "的资格，属于[无偿/自我推广](./Unpaid_Self_Promotion)，请参阅下方的特殊情况。
 
 **特殊情况案例**
-1. 小插曲和"再见"片段应为[离题闲聊/玩笑](./Tangents_Jokes.md)。
+1. 小插曲和"再见"片段应为[离题闲聊/玩笑](./Tangents_Jokes)。
 2. 广告片段应始终单独剪辑。
-3. [无偿/自我推广](./Unpaid_Self_Promotion.md)与[三连/订阅提醒](./Interaction_Reminder_(Subscribe).md)如果可能的话应尽可能单独标记，但如果无法分离则可以包含在内。
+3. [无偿/自我推广](./Unpaid_Self_Promotion)与[三连/订阅提醒](./Interaction_Reminder_(Subscribe))如果可能的话应尽可能单独标记，但如果无法分离则可以包含在内。

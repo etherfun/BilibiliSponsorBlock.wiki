@@ -26,7 +26,7 @@
     >译者注: 这段话原文是"An intro segment which contains a warning that protects the viewer should have the warning left out or not be marked at all."翻译过来为"包含保护观众警告的开场片段，应将警告移除或不进行标记"前后文冲突了
 
 这个分类<b>不</b>适用于：
-- 跳到视频的有趣部分。如有需要请使用[精彩时刻/重点](./HighLight.md)。
+- 跳到视频的有趣部分。如有需要请使用[精彩时刻/重点](./HighLight)。
 - 延时摄影
 - 慢动作片段
 - B-roll
