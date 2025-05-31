@@ -1,0 +1,23 @@
+用户指南
+- [WIKI](wiki)
+- [片段标记类型](Category%20Types)
+- [片段类型](Category)
+    - [广告](Sponsor)
+    - [无偿/自我推广](Unpaid_Self_Promotion)
+    - [柔性推广/品牌合作](Full_Video_Labels#柔性推广品牌合作)
+    - [三连/订阅提醒](Interaction_Reminder_(Subscribe))
+    - [精彩时刻/重点](HighLight)
+    - [过场/开场动画](Intermission_Intro_Animation)
+    - [鸣谢/结束画面](Endcards_Credits_(Outro))
+    - [回顾/概要](Preview_Recap_Hook)
+    - [离题闲聊/玩笑](Tangents_Jokes)
+    - [音乐:非音乐部分](Music_Non-Music_Section)
+    - [静音片段](Mute_Segment)
+    - [完整视频标签](Full_Video_Labels)
+- [提交片段提示](Submitting%20Tips)
+- [标记片段提示](Creating%20Segments)
+- [第三方移植](3rd_Party_Ports)
+
+开发指南
+- [API文档](API)
+- [贡献指南](https://github.com/hanydd/BilibiliSponsorBlock/blob/master/CONTRIBUTING.md)
