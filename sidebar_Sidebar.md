@@ -13,7 +13,7 @@
     - [离题闲聊/玩笑](Tangents%20Jokes)
     - [音乐:非音乐部分](Music%20Non-Music%20Section)
     - [静音片段](Mute%20Segment)
-    - [完整视频标签](Full%20Video%20Labels)
+    - [整个视频标签](Full%20Video%20Labels)
 - [提交片段提示](Submitting%20Tips)
 - [标记片段提示](Creating%20Segments)
 - [第三方移植](3rd%20Party%20Ports)
