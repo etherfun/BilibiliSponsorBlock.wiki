@@ -1,8 +1,6 @@
-[API 文档](API) 您可以所以这些接口接入BilibiliSponsorBlock
+[API 文档](API) 您可以使用这些接口接入BilibiliSponsorBlock
 
 [WIKI](Wiki) 您可以在这里找到一些关于片段类型的简略信息
-
-[Category Types](Category%20Types) 您可以在这里找到一些关于片段类型的详细信息和示例
 
 [Submitting Tips](Submitting%20tips) 您可以在这里找到一些关于提交片段的建议和提示
 
