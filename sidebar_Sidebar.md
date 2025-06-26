@@ -1,7 +1,6 @@
 ### **用户指南**
 - [HOME](Home)
 - [WIKI](wiki)
-- [片段标记类型](Category%20Types)
 - 片段类型
     - [广告](Sponsor)
     - [无偿/自我推广](Unpaid%20Self%20Promotion)
