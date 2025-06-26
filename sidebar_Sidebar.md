@@ -1,4 +1,5 @@
 ### **用户指南**
+- [HOME](Home)
 - [WIKI](wiki)
 - [片段标记类型](Category%20Types)
 - 片段类型
