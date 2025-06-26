@@ -1,7 +1,7 @@
 ### **用户指南**
 - [WIKI](wiki)
 - [片段标记类型](Category%20Types)
-- [片段类型](Category)
+- 片段类型
     - [广告](Sponsor)
     - [无偿/自我推广](Unpaid%20Self%20Promotion)
     - [柔性推广/品牌合作](Full%20Video%20Labels#柔性推广品牌合作)
